@@ -23,7 +23,7 @@
     "name": "Project Zomboid",
     "min_players": 1,
     "max_players": 32,
-    "weight_gb": 5,
+    "weight_gb": 10,
     "is_free": false,
     "graphics": "medium",
     "description": "El juego definitivo de supervivencia zombie en solitario o cooperativo: construye, fabrica, lucha, cultiva y pesca en una lucha desesperada por sobrevivir.",
@@ -40,7 +40,7 @@
     "name": "Rocket League",
     "min_players": 1,
     "max_players": 8,
-    "weight_gb": 20,
+    "weight_gb": 35,
     "is_free": true,
     "graphics": "medium",
     "description": "¡Fútbol de estilo arcade y caos vehicular de alta potencia! Personaliza tu coche, entra a la cancha y compite en uno de los juegos deportivos más aclamados.",
@@ -57,7 +57,7 @@
     "id": "worms-ultimate-mayhem",
     "name": "Worms Ultimate Mayhem",
     "min_players": 1,
-    "max_players": 6,
+    "max_players": 4,
     "weight_gb": 2,
     "is_free": false,
     "graphics": "low",
@@ -130,7 +130,7 @@
     "name": "Warcraft III: The Frozen Throne",
     "min_players": 1,
     "max_players": 12,
-    "weight_gb": 3,
+    "weight_gb": 2,
     "is_free": false,
     "graphics": "low",
     "description": "La legendaria expansión del clásico juego de estrategia en tiempo real de Blizzard. Lucha por el destino de Azeroth comandando orcos, humanos, elfos y muertos vivientes.",
@@ -167,7 +167,7 @@
     "weight_gb": 0.1,
     "is_free": true,
     "graphics": "low",
-    "description": "El teléfono descompuesto con dibujos. Reúne a tus amigos en llamadas de discord o salas de chat y prepárate para reír a carcajadas con los resultados finales.",
+    "description": "El teléfono descompuesto con dibujos. Reúne a tus amigos en llamadas de Discord o salas de chat y prepárate para reír a carcajadas con los resultados finales.",
     "steam_appid": null,
     "rawg_slug": "gartic-phone",
     "cover_image": "https://cdn2.steamgriddb.com/thumb/ceddc0f48e572cd047d831cb71ed165e.jpg",
@@ -196,15 +196,15 @@
   },
   {
     "id": "cs-go",
-    "name": "Counter-Strike: Global Offensive",
+    "name": "Counter-Strike 2",
     "min_players": 1,
     "max_players": 10,
-    "weight_gb": 30,
+    "weight_gb": 45,
     "is_free": true,
     "graphics": "medium",
-    "description": "El shooter táctico en primera persona por excelencia. Únete a escuadrones de terroristas o antiterroristas y compite en mapas clásicos competitivos.",
+    "description": "El shooter táctico en primera persona de Valve (sucesor de CS:GO). Únete a escuadrones de terroristas o antiterroristas y compite en mapas clásicos en el motor Source 2.",
     "steam_appid": 730,
-    "rawg_slug": "counter-strike-global-offensive",
+    "rawg_slug": "counter-strike-2",
     "cover_image": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg",
     "bg_image": "https://cdn.akamai.steamstatic.com/steam/apps/730/library_hero.jpg",
     "platforms": [
@@ -225,7 +225,8 @@
     "cover_image": "https://cdn.akamai.steamstatic.com/steam/apps/550/header.jpg",
     "bg_image": "https://cdn.akamai.steamstatic.com/steam/apps/550/library_hero.jpg",
     "platforms": [
-      "pc"
+      "pc",
+      "console"
     ]
   },
   {
@@ -233,7 +234,7 @@
     "name": "BombSquad",
     "min_players": 1,
     "max_players": 8,
-    "weight_gb": 0.5,
+    "weight_gb": 0.2,
     "is_free": true,
     "graphics": "low",
     "description": "¡Haz estallar a tus amigos en minijuegos que van desde capturar la bandera hasta hockey explosivo! Con físicas divertidas y diversión caótica multijugador.",
@@ -243,7 +244,6 @@
     "bg_image": "https://cdn2.steamgriddb.com/thumb/328c4d97a2309bd4894e36a5e450bb21.jpg",
     "platforms": [
       "pc",
-      "console",
       "mobile"
     ]
   },
@@ -261,7 +261,8 @@
     "cover_image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=600&auto=format&fit=crop",
     "bg_image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop",
     "platforms": [
-      "pc"
+      "pc",
+      "console"
     ]
   },
   {
@@ -269,10 +270,10 @@
     "name": "Overcooked!",
     "min_players": 1,
     "max_players": 4,
-    "weight_gb": 2,
+    "weight_gb": 1,
     "is_free": false,
     "graphics": "medium",
-    "description": "Un caótico juego de cocina cooperativo para de uno a cuatro jugadores. Trabajando en equipo, tú y tus compañeros chefs deben preparar sabrosos pedidos.",
+    "description": "Un caótico juego de cocina cooperativo para uno a cuatro jugadores. Trabajando en equipo, tú y tus compañeros chefs deben preparar sabrosos pedidos.",
     "steam_appid": 448510,
     "rawg_slug": "overcooked",
     "cover_image": "https://cdn.akamai.steamstatic.com/steam/apps/448510/header.jpg",
@@ -287,7 +288,7 @@
     "name": "League of Legends",
     "min_players": 1,
     "max_players": 10,
-    "weight_gb": 16,
+    "weight_gb": 35,
     "is_free": true,
     "graphics": "medium",
     "description": "El MOBA más popular del mundo. Forma equipo con cuatro aliados y enfréntate en batallas estratégicas en tiempo real para destruir el Nexo enemigo.",
@@ -304,7 +305,7 @@
     "name": "Brawlhalla",
     "min_players": 1,
     "max_players": 8,
-    "weight_gb": 0.8,
+    "weight_gb": 1.5,
     "is_free": true,
     "graphics": "low",
     "description": "Un juego de lucha de plataformas en 2D gratuito donde los guerreros más grandes de la historia se enfrentan en un torneo eterno de proporciones épicas.",
@@ -323,7 +324,7 @@
     "name": "Clash Royale",
     "min_players": 1,
     "max_players": 4,
-    "weight_gb": 0.5,
+    "weight_gb": 1,
     "is_free": true,
     "graphics": "low",
     "description": "Juego de estrategia en tiempo real basado en cartas del universo Clash. Lucha en la arena derribando las torres de coronas enemigas en partidas de 3 minutos.",
@@ -333,6 +334,42 @@
     "bg_image": "https://cdn2.steamgriddb.com/thumb/b28f23cc5c222fa13e8c051dbf145d7a.jpg",
     "platforms": [
       "mobile"
+    ]
+  },
+  {
+    "id": "among-us",
+    "name": "Among Us",
+    "min_players": 4,
+    "max_players": 15,
+    "weight_gb": 0.5,
+    "is_free": false,
+    "graphics": "low",
+    "description": "Juego multijugador de deducción social en el espacio. Completa tareas en la nave junto a la tripulación mientras intentas descubrir a los impostores antes de que saboteen el viaje.",
+    "steam_appid": 945360,
+    "rawg_slug": "among-us",
+    "cover_image": "https://cdn.akamai.steamstatic.com/steam/apps/945360/header.jpg",
+    "bg_image": "https://cdn.akamai.steamstatic.com/steam/apps/945360/library_hero.jpg",
+    "platforms": [
+      "pc",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "deadlock",
+    "name": "Deadlock",
+    "min_players": 1,
+    "max_players": 12,
+    "weight_gb": 35,
+    "is_free": true,
+    "graphics": "high",
+    "description": "Shooter en tercera persona y MOBA 6v6 de Valve. Combina tiroteos tácticos, movilidad vertical por carriles y habilidades únicas para destruir al Patrón enemigo.",
+    "steam_appid": 1422450,
+    "rawg_slug": "deadlock",
+    "cover_image": "https://cdn.akamai.steamstatic.com/steam/apps/1422450/header.jpg",
+    "bg_image": "https://cdn.akamai.steamstatic.com/steam/apps/1422450/library_hero.jpg",
+    "platforms": [
+      "pc"
     ]
   }
 ]

@@ -229,7 +229,6 @@ document.addEventListener('DOMContentLoaded', () => {
           <h2 class="suggest-hero-title">¿Falta algún juego?</h2>
           <p class="suggest-hero-desc">Ayúdanos a expandir el catálogo. Si conoces algún juego online divertido que funcione en computadoras de bajos recursos, envíanos los detalles.</p>
           <div class="glow-box">
-             <span>🚀</span>
              <p>Las sugerencias se guardarán en nuestra base de datos en Google Sheets y nos llegará una notificación directa a Discord para revisarlo.</p>
           </div>
         </div>
